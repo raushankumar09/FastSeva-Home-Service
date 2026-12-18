@@ -1,4 +1,4 @@
-import 'package:fast_seva_home_services/splash_screen.dart';
+import 'package:fast_seva_home_services/views/splash_screen.dart';
 import 'package:flutter/material.dart';
 
 void main() {
