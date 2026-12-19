@@ -19,9 +19,12 @@ class _SplashScreenState extends State<SplashScreen> {
     super.initState();
 
     Timer(const Duration(seconds: 3), () {
-      context.go('/login');
+      if (mounted) {
+        context.go('/login');
+      }
     });
   }
+
 
   @override
   Widget build(BuildContext context) {
